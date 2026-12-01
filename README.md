@@ -1,5 +1,7 @@
 # MovieLens Recommendation System
 
+![mlcv-movie-reccomendation- technical overview](docs/figure.jpg)
+
 Author: Jon McCaffrey
 
 # Contents
